@@ -1,0 +1,4 @@
+interface:
+  display_name: "Notion Inbox Writer"
+  short_description: "Create exact notes in Notion Inbox Ideas."
+  default_prompt: "Use $notion-inbox-writer to create a new Ideas note from this formatted note."
